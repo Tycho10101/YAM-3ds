@@ -51,7 +51,6 @@ function ui.render_ui(screen, screen_data, textures)
 			local x, y = 0, 0
 			if container.alignment == "center" then
 				x, y = math.floor((screen_width - widget.w) / 2), math.floor(container.top + y_offset)
-				x = 0
 			else
 				error("No renderer for alignment: " .. container.alignment)
 			end

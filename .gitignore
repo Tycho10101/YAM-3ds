@@ -1,6 +1,9 @@
 # VSCode
 .vscode
 
+# Me developing on my phone
+.nomedia
+
 # Compiled Lua sources
 luac.out
 
